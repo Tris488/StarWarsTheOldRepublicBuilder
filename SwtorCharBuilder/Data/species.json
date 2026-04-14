@@ -1,0 +1,122 @@
+{
+  "species": [
+    {
+      "id": "human",
+      "name": "Human",
+      "description": "Humans are the most populous and politically dominant species in the galaxy. Versatile and adaptable, they can be found in every corner of known space and excel in any profession.",
+      "defaultClasses": [
+        "sith_warrior",
+        "sith_inquisitor",
+        "bounty_hunter",
+        "imperial_agent",
+        "jedi_knight",
+        "jedi_consular",
+        "trooper",
+        "smuggler"
+      ]
+    },
+    {
+      "id": "cyborg",
+      "name": "Cyborg",
+      "description": "Cyborgs are individuals who have replaced parts of their bodies with cybernetic implants. The reasons for these augmentations vary from injury and necessity to a personal pursuit of perfection.",
+      "defaultClasses": [
+        "sith_warrior",
+        "sith_inquisitor",
+        "bounty_hunter",
+        "imperial_agent",
+        "jedi_knight",
+        "jedi_consular",
+        "trooper",
+        "smuggler"
+      ]
+    },
+    {
+      "id": "zabrak",
+      "name": "Zabrak",
+      "description": "A near-Human species native to Iridonia and Dathomir, Zabrak are recognized by their facial tattoos and the array of vestigial horns crowning their heads. Fiercely independent and proud, they have a strong warrior tradition.",
+      "defaultClasses": [
+        "sith_warrior",
+        "sith_inquisitor",
+        "bounty_hunter",
+        "imperial_agent",
+        "jedi_knight",
+        "jedi_consular",
+        "trooper",
+        "smuggler"
+      ]
+    },
+    {
+      "id": "twilek",
+      "name": "Twi'lek",
+      "description": "Twi'leks are a colorful, sensual species easily identified by the pair of long, prehensile tentacles called lekku that grow from their skulls. Their homeworld of Ryloth has long been a target of slavers and criminal cartels.",
+      "defaultClasses": [
+        "sith_inquisitor",
+        "jedi_consular",
+        "smuggler"
+      ]
+    },
+    {
+      "id": "mirialan",
+      "name": "Mirialan",
+      "description": "A deeply spiritual near-Human species from the world of Mirial, Mirialans are recognized by their green-yellow skin and the geometric tattoos that mark significant accomplishments in their lives. Many feel a deep connection to the Force.",
+      "defaultClasses": [
+        "jedi_knight",
+        "jedi_consular"
+      ]
+    },
+    {
+      "id": "miraluka",
+      "name": "Miraluka",
+      "description": "A species of near-Humans whose eye sockets are empty, Miraluka 'see' the world entirely through the Force. Their connection to the living energy of the galaxy makes them naturally suited to the path of the Jedi.",
+      "defaultClasses": [
+        "jedi_knight",
+        "jedi_consular"
+      ]
+    },
+    {
+      "id": "sith_pureblood",
+      "name": "Sith Pureblood",
+      "description": "Descendants of the original Sith species crossbred with ancient Dark Jedi, the Sith Pureblood are easily recognized by their crimson skin and bone spurs. Their bloodline carries an inherent affinity for the dark side of the Force.",
+      "defaultClasses": [
+        "sith_warrior",
+        "sith_inquisitor"
+      ]
+    },
+    {
+      "id": "chiss",
+      "name": "Chiss",
+      "description": "A blue-skinned, red-eyed near-Human species from the Unknown Regions, the Chiss are renowned for their disciplined, calculating nature and tactical brilliance. Most serve the Empire of their own choosing.",
+      "defaultClasses": [
+        "bounty_hunter",
+        "imperial_agent"
+      ]
+    },
+    {
+      "id": "rattataki",
+      "name": "Rattataki",
+      "description": "Pale-skinned and hairless, the Rattataki come from a harsh, isolated world where brutal gladiatorial combat is a way of life. The few who escape Rattatak often become deadly warriors and assassins.",
+      "defaultClasses": [
+        "sith_inquisitor",
+        "bounty_hunter"
+      ]
+    },
+    {
+      "id": "cathar",
+      "name": "Cathar",
+      "description": "A feline species from the world of Cathar, the Cathar are passionate, fierce and loyal. Long persecuted by the Mandalorians, many have joined the Republic military or the Jedi Order to fight injustice across the galaxy.",
+      "defaultClasses": []
+    },
+    {
+      "id": "togruta",
+      "name": "Togruta",
+      "description": "A colorful species from the world of Shili, Togruta are easily recognized by their head-tails and the striking montrals that crown their heads. Communal by nature, they have produced some of the Jedi Order's most celebrated members.",
+      "defaultClasses": []
+    },
+    {
+      "id": "nautolan",
+      "name": "Nautolan",
+      "description": "An amphibious species from the watery world of Glee Anselm, Nautolans are recognized by their large black eyes and the fourteen sensitive head-tresses that allow them to read the emotions of those around them.",
+      "defaultClasses": []
+    }
+  ]
+}

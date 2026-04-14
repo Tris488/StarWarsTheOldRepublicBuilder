@@ -1,0 +1,944 @@
+{
+  "equipment": [
+    {
+      "id": "thyrsian_force_masters_headgear",
+      "name": "Thyrsian Force-Master's Headgear",
+      "slot": "Head",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 838,
+        "Endurance": 891,
+        "Power": 419,
+        "Critical": 419
+      }
+    },
+    {
+      "id": "thyrsian_targeters_helmet",
+      "name": "Thyrsian Targeter's Helmet",
+      "slot": "Head",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 838,
+        "Endurance": 891,
+        "Power": 419,
+        "Alacrity": 419
+      }
+    },
+    {
+      "id": "rakata_force_masters_headgear",
+      "name": "Rakata Force-Master's Headgear",
+      "slot": "Head",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 891,
+        "Endurance": 838,
+        "Power": 419,
+        "Critical": 419
+      }
+    },
+    {
+      "id": "conquerors_combat_helmet",
+      "name": "Conqueror's Combat Helmet",
+      "slot": "Head",
+      "rarity": "Prototype",
+      "level": 80,
+      "rating": 336,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 802,
+        "Endurance": 858,
+        "Power": 401,
+        "Accuracy": 401
+      }
+    },
+    {
+      "id": "recruits_field_helm",
+      "name": "Recruit's Field Helm",
+      "slot": "Head",
+      "rarity": "Premium",
+      "level": 80,
+      "rating": 326,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 740,
+        "Endurance": 791,
+        "Defense": 370
+      }
+    },
+    {
+      "id": "thyrsian_force_masters_chestguard",
+      "name": "Thyrsian Force-Master's Chestguard",
+      "slot": "Chest",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 838,
+        "Endurance": 891,
+        "Power": 419,
+        "Critical": 419
+      }
+    },
+    {
+      "id": "thyrsian_combat_medics_chestguard",
+      "name": "Thyrsian Combat Medic's Chestguard",
+      "slot": "Chest",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 838,
+        "Endurance": 891,
+        "Power": 419,
+        "Alacrity": 419
+      }
+    },
+    {
+      "id": "rakata_combat_techs_breastplate",
+      "name": "Rakata Combat Tech's Breastplate",
+      "slot": "Chest",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 891,
+        "Endurance": 838,
+        "Power": 419,
+        "Accuracy": 419
+      }
+    },
+    {
+      "id": "war_hero_battlemasters_chestplate",
+      "name": "War Hero Battlemaster's Chestplate",
+      "slot": "Chest",
+      "rarity": "Prototype",
+      "level": 80,
+      "rating": 332,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 814,
+        "Endurance": 866,
+        "Defense": 407,
+        "Shield": 407
+      }
+    },
+    {
+      "id": "field_techs_jacket",
+      "name": "Field Tech's Jacket",
+      "slot": "Chest",
+      "rarity": "Standard",
+      "level": 80,
+      "rating": 320,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 698,
+        "Endurance": 745
+      }
+    },
+    {
+      "id": "thyrsian_force_masters_gauntlets",
+      "name": "Thyrsian Force-Master's Gauntlets",
+      "slot": "Hands",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Critical": 314
+      }
+    },
+    {
+      "id": "thyrsian_targeters_gauntlets",
+      "name": "Thyrsian Targeter's Gauntlets",
+      "slot": "Hands",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Accuracy": 314
+      }
+    },
+    {
+      "id": "rakata_force_masters_handwraps",
+      "name": "Rakata Force-Master's Handwraps",
+      "slot": "Hands",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 668,
+        "Endurance": 628,
+        "Power": 314,
+        "Alacrity": 314
+      }
+    },
+    {
+      "id": "veterans_combat_gloves",
+      "name": "Veteran's Combat Gloves",
+      "slot": "Hands",
+      "rarity": "Premium",
+      "level": 80,
+      "rating": 326,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 555,
+        "Endurance": 593,
+        "Power": 277
+      }
+    },
+    {
+      "id": "thyrsian_force_masters_belt",
+      "name": "Thyrsian Force-Master's Belt",
+      "slot": "Waist",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Critical": 314
+      }
+    },
+    {
+      "id": "thyrsian_combat_medics_belt",
+      "name": "Thyrsian Combat Medic's Belt",
+      "slot": "Waist",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Alacrity": 314
+      }
+    },
+    {
+      "id": "rakata_combat_techs_belt",
+      "name": "Rakata Combat Tech's Belt",
+      "slot": "Waist",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 668,
+        "Endurance": 628,
+        "Power": 314,
+        "Accuracy": 314
+      }
+    },
+    {
+      "id": "conquerors_war_belt",
+      "name": "Conqueror's War Belt",
+      "slot": "Waist",
+      "rarity": "Prototype",
+      "level": 80,
+      "rating": 332,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 600,
+        "Endurance": 642,
+        "Defense": 300
+      }
+    },
+    {
+      "id": "thyrsian_force_masters_lower_robe",
+      "name": "Thyrsian Force-Master's Lower Robe",
+      "slot": "Legs",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 838,
+        "Endurance": 891,
+        "Power": 419,
+        "Critical": 419
+      }
+    },
+    {
+      "id": "thyrsian_targeters_pants",
+      "name": "Thyrsian Targeter's Pants",
+      "slot": "Legs",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 838,
+        "Endurance": 891,
+        "Power": 419,
+        "Accuracy": 419
+      }
+    },
+    {
+      "id": "rakata_combat_techs_legguards",
+      "name": "Rakata Combat Tech's Legguards",
+      "slot": "Legs",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 891,
+        "Endurance": 838,
+        "Power": 419,
+        "Alacrity": 419
+      }
+    },
+    {
+      "id": "battlefield_technicians_pants",
+      "name": "Battlefield Technician's Pants",
+      "slot": "Legs",
+      "rarity": "Premium",
+      "level": 80,
+      "rating": 326,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 740,
+        "Endurance": 791,
+        "Shield": 370
+      }
+    },
+    {
+      "id": "thyrsian_force_masters_boots",
+      "name": "Thyrsian Force-Master's Boots",
+      "slot": "Feet",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Critical": 314
+      }
+    },
+    {
+      "id": "thyrsian_combat_medics_boots",
+      "name": "Thyrsian Combat Medic's Boots",
+      "slot": "Feet",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Alacrity": 314
+      }
+    },
+    {
+      "id": "rakata_targeters_boots",
+      "name": "Rakata Targeter's Boots",
+      "slot": "Feet",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 668,
+        "Endurance": 628,
+        "Power": 314,
+        "Accuracy": 314
+      }
+    },
+    {
+      "id": "conquerors_assault_boots",
+      "name": "Conqueror's Assault Boots",
+      "slot": "Feet",
+      "rarity": "Prototype",
+      "level": 80,
+      "rating": 332,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 600,
+        "Endurance": 642,
+        "Defense": 300
+      }
+    },
+    {
+      "id": "recruits_field_boots",
+      "name": "Recruit's Field Boots",
+      "slot": "Feet",
+      "rarity": "Standard",
+      "level": 80,
+      "rating": 320,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 530,
+        "Endurance": 568
+      }
+    },
+    {
+      "id": "thyrsian_force_masters_lightsaber",
+      "name": "Thyrsian Force-Master's Lightsaber",
+      "slot": "MainHand",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Lightsaber",
+      "stats": {
+        "Mastery": 1729,
+        "Endurance": 891,
+        "Power": 419,
+        "Critical": 419,
+        "ForcePower": 1885
+      }
+    },
+    {
+      "id": "rakata_avengers_lightsaber",
+      "name": "Rakata Avenger's Lightsaber",
+      "slot": "MainHand",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Lightsaber",
+      "stats": {
+        "Mastery": 1885,
+        "Endurance": 891,
+        "Power": 419,
+        "Accuracy": 419,
+        "ForcePower": 1729
+      }
+    },
+    {
+      "id": "thyrsian_stalkers_doublesaber",
+      "name": "Thyrsian Stalker's Double-Bladed Lightsaber",
+      "slot": "MainHand",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Double-Bladed Lightsaber",
+      "stats": {
+        "Mastery": 1729,
+        "Endurance": 891,
+        "Power": 419,
+        "Alacrity": 419,
+        "ForcePower": 1885
+      }
+    },
+    {
+      "id": "rakata_shadow_masters_doublesaber",
+      "name": "Rakata Shadow-Master's Double-Bladed Lightsaber",
+      "slot": "MainHand",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Double-Bladed Lightsaber",
+      "stats": {
+        "Mastery": 1885,
+        "Endurance": 891,
+        "Power": 419,
+        "Critical": 419,
+        "ForcePower": 1729
+      }
+    },
+    {
+      "id": "thyrsian_field_techs_blaster_pistol",
+      "name": "Thyrsian Field Tech's Blaster Pistol",
+      "slot": "MainHand",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Blaster Pistol",
+      "stats": {
+        "Mastery": 1729,
+        "Endurance": 891,
+        "Power": 419,
+        "Critical": 419,
+        "TechPower": 1885
+      }
+    },
+    {
+      "id": "rakata_enforcers_blaster_pistol",
+      "name": "Rakata Enforcer's Blaster Pistol",
+      "slot": "MainHand",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Blaster Pistol",
+      "stats": {
+        "Mastery": 1885,
+        "Endurance": 891,
+        "Power": 419,
+        "Accuracy": 419,
+        "TechPower": 1729
+      }
+    },
+    {
+      "id": "thyrsian_vanguards_blaster_rifle",
+      "name": "Thyrsian Vanguard's Blaster Rifle",
+      "slot": "MainHand",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Blaster Rifle",
+      "stats": {
+        "Mastery": 1729,
+        "Endurance": 891,
+        "Power": 419,
+        "Alacrity": 419,
+        "TechPower": 1885
+      }
+    },
+    {
+      "id": "thyrsian_marksmans_sniper_rifle",
+      "name": "Thyrsian Marksman's Sniper Rifle",
+      "slot": "MainHand",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Sniper Rifle",
+      "stats": {
+        "Mastery": 1729,
+        "Endurance": 891,
+        "Power": 419,
+        "Accuracy": 419,
+        "TechPower": 1885
+      }
+    },
+    {
+      "id": "rakata_eliminators_sniper_rifle",
+      "name": "Rakata Eliminator's Sniper Rifle",
+      "slot": "MainHand",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Sniper Rifle",
+      "stats": {
+        "Mastery": 1885,
+        "Endurance": 891,
+        "Power": 419,
+        "Critical": 419,
+        "TechPower": 1729
+      }
+    },
+    {
+      "id": "thyrsian_demolishers_assault_cannon",
+      "name": "Thyrsian Demolisher's Assault Cannon",
+      "slot": "MainHand",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Assault Cannon",
+      "stats": {
+        "Mastery": 1729,
+        "Endurance": 891,
+        "Power": 419,
+        "Critical": 419,
+        "TechPower": 1885
+      }
+    },
+    {
+      "id": "thyrsian_brawlers_scattergun",
+      "name": "Thyrsian Brawler's Scattergun",
+      "slot": "MainHand",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Scattergun",
+      "stats": {
+        "Mastery": 1729,
+        "Endurance": 891,
+        "Power": 419,
+        "Alacrity": 419,
+        "TechPower": 1885
+      }
+    },
+    {
+      "id": "ancient_techstaff_of_dread",
+      "name": "Ancient Techstaff of Dread",
+      "slot": "MainHand",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": "Techstaff",
+      "stats": {
+        "Mastery": 1885,
+        "Endurance": 891,
+        "Power": 419,
+        "Critical": 419,
+        "TechPower": 1729
+      }
+    },
+    {
+      "id": "thyrsian_force_masters_focus",
+      "name": "Thyrsian Force-Master's Focus",
+      "slot": "OffHand",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Critical": 314,
+        "ForcePower": 1729
+      }
+    },
+    {
+      "id": "thyrsian_combat_medics_generator",
+      "name": "Thyrsian Combat Medic's Generator",
+      "slot": "OffHand",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Alacrity": 314,
+        "TechPower": 1729
+      }
+    },
+    {
+      "id": "rakata_defenders_shield_generator",
+      "name": "Rakata Defender's Shield Generator",
+      "slot": "OffHand",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 668,
+        "Endurance": 628,
+        "Defense": 314,
+        "Shield": 314,
+        "Absorption": 314
+      }
+    },
+    {
+      "id": "veterans_offhand_pistol",
+      "name": "Veteran's Offhand Pistol",
+      "slot": "OffHand",
+      "rarity": "Prototype",
+      "level": 80,
+      "rating": 332,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 600,
+        "Endurance": 642,
+        "Power": 300,
+        "TechPower": 1656
+      }
+    },
+    {
+      "id": "thyrsian_force_masters_implant_a",
+      "name": "Thyrsian Force-Master's Implant",
+      "slot": "Implant1",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Critical": 314
+      }
+    },
+    {
+      "id": "thyrsian_targeters_implant_a",
+      "name": "Thyrsian Targeter's Implant",
+      "slot": "Implant1",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Accuracy": 314
+      }
+    },
+    {
+      "id": "rakata_combat_techs_implant_a",
+      "name": "Rakata Combat Tech's Advanced Implant",
+      "slot": "Implant1",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 668,
+        "Endurance": 628,
+        "Power": 314,
+        "Alacrity": 314
+      }
+    },
+    {
+      "id": "conquerors_field_implant",
+      "name": "Conqueror's Field Implant",
+      "slot": "Implant1",
+      "rarity": "Prototype",
+      "level": 80,
+      "rating": 332,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 600,
+        "Endurance": 642,
+        "Defense": 300
+      }
+    },
+    {
+      "id": "thyrsian_force_masters_implant_b",
+      "name": "Thyrsian Force-Master's Reinforced Implant",
+      "slot": "Implant2",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Alacrity": 314
+      }
+    },
+    {
+      "id": "thyrsian_combat_medics_implant_b",
+      "name": "Thyrsian Combat Medic's Reinforced Implant",
+      "slot": "Implant2",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Critical": 314
+      }
+    },
+    {
+      "id": "rakata_combat_techs_implant_b",
+      "name": "Rakata Combat Tech's Reinforced Implant",
+      "slot": "Implant2",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 668,
+        "Endurance": 628,
+        "Power": 314,
+        "Accuracy": 314
+      }
+    },
+    {
+      "id": "veterans_implant",
+      "name": "Veteran's Implant",
+      "slot": "Implant2",
+      "rarity": "Premium",
+      "level": 80,
+      "rating": 326,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 555,
+        "Endurance": 593,
+        "Shield": 277
+      }
+    },
+    {
+      "id": "thyrsian_force_masters_earpiece",
+      "name": "Thyrsian Force-Master's Earpiece",
+      "slot": "Earpiece",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Critical": 314
+      }
+    },
+    {
+      "id": "thyrsian_targeters_earpiece",
+      "name": "Thyrsian Targeter's Earpiece",
+      "slot": "Earpiece",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 628,
+        "Endurance": 668,
+        "Power": 314,
+        "Accuracy": 314
+      }
+    },
+    {
+      "id": "rakata_combat_techs_microphone",
+      "name": "Rakata Combat Tech's Microphone",
+      "slot": "Earpiece",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 668,
+        "Endurance": 628,
+        "Power": 314,
+        "Alacrity": 314
+      }
+    },
+    {
+      "id": "conquerors_field_earpiece",
+      "name": "Conqueror's Field Earpiece",
+      "slot": "Earpiece",
+      "rarity": "Prototype",
+      "level": 80,
+      "rating": 332,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 600,
+        "Endurance": 642,
+        "Defense": 300
+      }
+    },
+    {
+      "id": "relic_of_serendipitous_assault",
+      "name": "Relic of Serendipitous Assault",
+      "slot": "Relic1",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 553,
+        "Endurance": 627,
+        "Critical": 277
+      }
+    },
+    {
+      "id": "relic_of_devastating_vengeance",
+      "name": "Relic of Devastating Vengeance",
+      "slot": "Relic1",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 553,
+        "Endurance": 627,
+        "Power": 277
+      }
+    },
+    {
+      "id": "relic_of_focused_retribution",
+      "name": "Relic of Focused Retribution",
+      "slot": "Relic1",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 627,
+        "Endurance": 553,
+        "Power": 277
+      }
+    },
+    {
+      "id": "relic_of_reactive_warding",
+      "name": "Relic of Reactive Warding",
+      "slot": "Relic1",
+      "rarity": "Prototype",
+      "level": 80,
+      "rating": 336,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 530,
+        "Endurance": 600,
+        "Defense": 265
+      }
+    },
+    {
+      "id": "relic_of_ephemeral_mending",
+      "name": "Relic of Ephemeral Mending",
+      "slot": "Relic2",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 553,
+        "Endurance": 627,
+        "Alacrity": 277
+      }
+    },
+    {
+      "id": "relic_of_primeval_fatesealer",
+      "name": "Relic of Primeval Fatesealer",
+      "slot": "Relic2",
+      "rarity": "Artifact",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 553,
+        "Endurance": 627,
+        "Alacrity": 277
+      }
+    },
+    {
+      "id": "relic_of_boundless_ages",
+      "name": "Relic of Boundless Ages",
+      "slot": "Relic2",
+      "rarity": "Legendary",
+      "level": 80,
+      "rating": 340,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 627,
+        "Endurance": 553,
+        "Power": 277
+      }
+    },
+    {
+      "id": "relic_of_shrouded_crusader",
+      "name": "Relic of Shrouded Crusader",
+      "slot": "Relic2",
+      "rarity": "Prototype",
+      "level": 80,
+      "rating": 336,
+      "weaponType": null,
+      "stats": {
+        "Mastery": 530,
+        "Endurance": 600,
+        "Absorption": 265
+      }
+    }
+  ]
+}

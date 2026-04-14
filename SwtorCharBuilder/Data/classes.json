@@ -1,0 +1,569 @@
+{
+  "classes": [
+    {
+      "id": "sith_warrior",
+      "name": "Sith Warrior",
+      "faction": "Empire",
+      "description": "A weapon of the Emperor's hatred, the Sith Warrior is trained in the art of lightsaber combat and the use of the dark side of the Force to destroy the enemies of the Sith Empire.",
+      "weaponType": "Lightsaber",
+      "primaryStat": "Mastery",
+      "legacyPrimaryStat": "Strength",
+      "mirrorClass": "jedi_knight",
+      "defaultSpecies": [
+        "human",
+        "cyborg",
+        "zabrak",
+        "sith_pureblood"
+      ],
+      "advancedClasses": [
+        {
+          "id": "juggernaut",
+          "name": "Juggernaut",
+          "role": "Tank/DPS",
+          "description": "Encased in heavy armor, the Juggernaut wades through battle, withstanding tremendous damage and crushing all who stand against the Empire.",
+          "disciplines": [
+            {
+              "id": "immortal",
+              "name": "Immortal",
+              "role": "Tank",
+              "description": "Wields a single lightsaber and the dark side to absorb tremendous amounts of damage and protect allies on the battlefield."
+            },
+            {
+              "id": "vengeance",
+              "name": "Vengeance",
+              "role": "DPS",
+              "description": "Cleaves enemies apart with overwhelming, sustained lightsaber strikes fueled by raw, focused fury."
+            },
+            {
+              "id": "rage",
+              "name": "Rage",
+              "role": "DPS",
+              "description": "Channels the destructive power of unrestrained anger into devastating area attacks that crush groups of enemies."
+            }
+          ]
+        },
+        {
+          "id": "marauder",
+          "name": "Marauder",
+          "role": "DPS",
+          "description": "Wielding two lightsabers and unmatched ferocity, the Marauder is a relentless predator who tears through enemies with brutal efficiency.",
+          "disciplines": [
+            {
+              "id": "annihilation",
+              "name": "Annihilation",
+              "role": "DPS",
+              "description": "Tears enemies apart with bleeding lightsaber wounds that drain their life over time."
+            },
+            {
+              "id": "carnage",
+              "name": "Carnage",
+              "role": "DPS",
+              "description": "Strikes with blinding speed and precision, unleashing rapid lightsaber combos to overwhelm opponents."
+            },
+            {
+              "id": "fury",
+              "name": "Fury",
+              "role": "DPS",
+              "description": "Channels the dark side into explosive bursts of damage, crushing single targets and groups alike."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sith_inquisitor",
+      "name": "Sith Inquisitor",
+      "faction": "Empire",
+      "description": "Once a slave of the Empire, the Sith Inquisitor has clawed their way to power through ambition, cunning and a mastery of the dark side of the Force.",
+      "weaponType": "Lightsaber / Double-Bladed Lightsaber",
+      "primaryStat": "Mastery",
+      "legacyPrimaryStat": "Willpower",
+      "mirrorClass": "jedi_consular",
+      "defaultSpecies": [
+        "human",
+        "cyborg",
+        "zabrak",
+        "twilek",
+        "sith_pureblood",
+        "rattataki"
+      ],
+      "advancedClasses": [
+        {
+          "id": "assassin",
+          "name": "Assassin",
+          "role": "Tank/DPS",
+          "description": "Cloaked in shadow and wielding a double-bladed lightsaber, the Assassin strikes from the darkness with deadly precision.",
+          "disciplines": [
+            {
+              "id": "darkness",
+              "name": "Darkness",
+              "role": "Tank",
+              "description": "Surrounds the Assassin in dark side energies that absorb damage, allowing them to soak up punishment for the group."
+            },
+            {
+              "id": "deception",
+              "name": "Deception",
+              "role": "DPS",
+              "description": "Uses cunning and stealth to land devastating critical strikes that catch enemies off guard."
+            },
+            {
+              "id": "hatred",
+              "name": "Hatred",
+              "role": "DPS",
+              "description": "Drains the life from enemies with corrupting dark side energies that linger and spread."
+            }
+          ]
+        },
+        {
+          "id": "sorcerer",
+          "name": "Sorcerer",
+          "role": "Healer/DPS",
+          "description": "A master of dark side energies, the Sorcerer commands lightning, life and death from afar to crush enemies and sustain allies.",
+          "disciplines": [
+            {
+              "id": "corruption",
+              "name": "Corruption",
+              "role": "Healer",
+              "description": "Twists the Force to mend wounds and restore life, keeping allies alive even in the darkest hours."
+            },
+            {
+              "id": "lightning",
+              "name": "Lightning",
+              "role": "DPS",
+              "description": "Calls down storms of crackling Force lightning to obliterate enemies from a safe distance."
+            },
+            {
+              "id": "madness",
+              "name": "Madness",
+              "role": "DPS",
+              "description": "Inflicts agonizing damage over time, draining enemies of their vitality with corrupting dark side power."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bounty_hunter",
+      "name": "Bounty Hunter",
+      "faction": "Empire",
+      "description": "Armed with the deadliest weapons credits can buy and protected by an arsenal of armor, the Bounty Hunter chases the most dangerous and lucrative targets in the galaxy.",
+      "weaponType": "Blaster Pistols",
+      "primaryStat": "Mastery",
+      "legacyPrimaryStat": "Aim",
+      "mirrorClass": "trooper",
+      "defaultSpecies": [
+        "human",
+        "cyborg",
+        "zabrak",
+        "chiss",
+        "rattataki"
+      ],
+      "advancedClasses": [
+        {
+          "id": "powertech",
+          "name": "Powertech",
+          "role": "Tank/DPS",
+          "description": "Encased in heavy armor and bristling with flame, missile and grappling weaponry, the Powertech closes with enemies and burns them down at close range.",
+          "disciplines": [
+            {
+              "id": "shield_tech",
+              "name": "Shield Tech",
+              "role": "Tank",
+              "description": "Uses advanced shield technology and heavy armor to soak up damage and protect allies on the front lines."
+            },
+            {
+              "id": "advanced_prototype",
+              "name": "Advanced Prototype",
+              "role": "DPS",
+              "description": "Wields experimental weaponry to unleash high-impact, single-target damage at melee and mid range."
+            },
+            {
+              "id": "pyrotech",
+              "name": "Pyrotech",
+              "role": "DPS",
+              "description": "Sets enemies ablaze with flamethrowers and incendiary weapons, dealing devastating fire damage over time."
+            }
+          ]
+        },
+        {
+          "id": "mercenary",
+          "name": "Mercenary",
+          "role": "Healer/DPS",
+          "description": "Wielding twin blaster pistols and a back-mounted arsenal of missiles, the Mercenary rains death from a distance or keeps allies alive with combat medicine.",
+          "disciplines": [
+            {
+              "id": "bodyguard",
+              "name": "Bodyguard",
+              "role": "Healer",
+              "description": "Uses combat stims, kolto missiles and emergency medical tech to keep teammates alive in the heat of battle."
+            },
+            {
+              "id": "arsenal",
+              "name": "Arsenal",
+              "role": "DPS",
+              "description": "Locks onto targets and unleashes a relentless barrage of tracer missiles, blaster fire and high-impact rounds."
+            },
+            {
+              "id": "innovative_ordnance",
+              "name": "Innovative Ordnance",
+              "role": "DPS",
+              "description": "Layers enemies with explosive rounds, incendiaries and thermal detonators for sustained, escalating damage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imperial_agent",
+      "name": "Imperial Agent",
+      "faction": "Empire",
+      "description": "Operating in the shadows of the galaxy, the Imperial Agent uses guile, subterfuge and surgical violence to dismantle the enemies of the Sith Empire.",
+      "weaponType": "Blaster Rifle / Sniper Rifle",
+      "primaryStat": "Mastery",
+      "legacyPrimaryStat": "Cunning",
+      "mirrorClass": "smuggler",
+      "defaultSpecies": [
+        "human",
+        "cyborg",
+        "zabrak",
+        "chiss"
+      ],
+      "advancedClasses": [
+        {
+          "id": "operative",
+          "name": "Operative",
+          "role": "Healer/DPS",
+          "description": "A versatile field agent skilled in stealth, combat medicine and lethal close-quarters engagement.",
+          "disciplines": [
+            {
+              "id": "medicine",
+              "name": "Medicine",
+              "role": "Healer",
+              "description": "Uses kolto probes, stims and surgical expertise to keep the team alive in the most dangerous missions."
+            },
+            {
+              "id": "concealment",
+              "name": "Concealment",
+              "role": "DPS",
+              "description": "Strikes from stealth with vibroknife and blaster, dropping high-priority targets before they can react."
+            },
+            {
+              "id": "lethality",
+              "name": "Lethality",
+              "role": "DPS",
+              "description": "Poisons enemies with virulent toxins that kill slowly but inescapably from a safe distance."
+            }
+          ]
+        },
+        {
+          "id": "sniper",
+          "name": "Sniper",
+          "role": "DPS",
+          "description": "A master marksman who eliminates targets from extreme range with a sniper rifle, advanced cover tactics and explosive ordnance.",
+          "disciplines": [
+            {
+              "id": "marksmanship",
+              "name": "Marksmanship",
+              "role": "DPS",
+              "description": "Eliminates priority targets with precise, high-damage rifle shots from concealed cover positions."
+            },
+            {
+              "id": "engineering",
+              "name": "Engineering",
+              "role": "DPS",
+              "description": "Deploys probe drones, plasma traps and explosive ordnance to control the battlefield and shred enemies."
+            },
+            {
+              "id": "virulence",
+              "name": "Virulence",
+              "role": "DPS",
+              "description": "Coats rounds in lethal poisons that drain the life from targets over time, no matter where they hide."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jedi_knight",
+      "name": "Jedi Knight",
+      "faction": "Republic",
+      "description": "Defender of the Republic and champion of the Jedi Order, the Jedi Knight wields a lightsaber and the light side of the Force to protect the innocent and bring peace to the galaxy.",
+      "weaponType": "Lightsaber",
+      "primaryStat": "Mastery",
+      "legacyPrimaryStat": "Strength",
+      "mirrorClass": "sith_warrior",
+      "defaultSpecies": [
+        "human",
+        "cyborg",
+        "zabrak",
+        "mirialan",
+        "miraluka"
+      ],
+      "advancedClasses": [
+        {
+          "id": "guardian",
+          "name": "Guardian",
+          "role": "Tank/DPS",
+          "description": "Clad in heavy armor and wielding a single lightsaber, the Guardian stands between the innocent and the darkness, drawing enemy fire and shielding allies.",
+          "disciplines": [
+            {
+              "id": "defense",
+              "name": "Defense",
+              "role": "Tank",
+              "description": "Combines heavy armor and the protective power of the Force to absorb tremendous damage and safeguard allies."
+            },
+            {
+              "id": "vigilance",
+              "name": "Vigilance",
+              "role": "DPS",
+              "description": "Strikes down enemies with relentless, sustained lightsaber attacks burning with the light of the Force."
+            },
+            {
+              "id": "focus",
+              "name": "Focus",
+              "role": "DPS",
+              "description": "Concentrates the Force into devastating bursts of energy that strike single targets and entire groups alike."
+            }
+          ]
+        },
+        {
+          "id": "sentinel",
+          "name": "Sentinel",
+          "role": "DPS",
+          "description": "Wielding two lightsabers and the discipline of countless years of training, the Sentinel is a deadly warrior of the light side.",
+          "disciplines": [
+            {
+              "id": "watchman",
+              "name": "Watchman",
+              "role": "DPS",
+              "description": "Uses burning lightsaber strikes to inflict relentless damage over time, wearing enemies down inevitably."
+            },
+            {
+              "id": "combat",
+              "name": "Combat",
+              "role": "DPS",
+              "description": "A blur of motion in lightsaber duels, striking with precise, lightning-quick combos that overwhelm any foe."
+            },
+            {
+              "id": "concentration",
+              "name": "Concentration",
+              "role": "DPS",
+              "description": "Channels the Force into rapid, explosive lightsaber attacks that crush single targets and groups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jedi_consular",
+      "name": "Jedi Consular",
+      "faction": "Republic",
+      "description": "A scholar of the ancient ways and a master of the Force, the Jedi Consular seeks wisdom and understanding while standing ready to defend the Republic with mind and lightsaber.",
+      "weaponType": "Lightsaber / Double-Bladed Lightsaber",
+      "primaryStat": "Mastery",
+      "legacyPrimaryStat": "Willpower",
+      "mirrorClass": "sith_inquisitor",
+      "defaultSpecies": [
+        "human",
+        "cyborg",
+        "zabrak",
+        "twilek",
+        "mirialan",
+        "miraluka"
+      ],
+      "advancedClasses": [
+        {
+          "id": "shadow",
+          "name": "Shadow",
+          "role": "Tank/DPS",
+          "description": "A silent guardian who strikes from the shadows with a double-bladed lightsaber, the Shadow eliminates threats before they can endanger the Republic.",
+          "disciplines": [
+            {
+              "id": "kinetic_combat",
+              "name": "Kinetic Combat",
+              "role": "Tank",
+              "description": "Surrounds the Shadow in protective Force energies, allowing them to soak up damage and shield allies."
+            },
+            {
+              "id": "infiltration",
+              "name": "Infiltration",
+              "role": "DPS",
+              "description": "Uses stealth and lightning-fast lightsaber strikes to drop priority targets before they can respond."
+            },
+            {
+              "id": "serenity",
+              "name": "Serenity",
+              "role": "DPS",
+              "description": "Channels the Force into draining attacks that wither enemies with patient, inevitable damage over time."
+            }
+          ]
+        },
+        {
+          "id": "sage",
+          "name": "Sage",
+          "role": "Healer/DPS",
+          "description": "A master of the Force who heals the wounded and restores hope, or unleashes telekinetic power against the enemies of the Republic.",
+          "disciplines": [
+            {
+              "id": "seer",
+              "name": "Seer",
+              "role": "Healer",
+              "description": "Channels the light side of the Force to mend wounds and restore allies in the heat of battle."
+            },
+            {
+              "id": "telekinetics",
+              "name": "Telekinetics",
+              "role": "DPS",
+              "description": "Hurls debris, energy and pure Force at enemies, dealing massive ranged damage from a safe distance."
+            },
+            {
+              "id": "balance",
+              "name": "Balance",
+              "role": "DPS",
+              "description": "Walks the line between light and dark, draining life from enemies with corrupting Force energies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trooper",
+      "name": "Trooper",
+      "faction": "Republic",
+      "description": "An elite soldier of the Republic, the Trooper leads from the front lines with heavy armor, advanced weaponry and unwavering loyalty to the Republic and their squad.",
+      "weaponType": "Blaster Rifle",
+      "primaryStat": "Mastery",
+      "legacyPrimaryStat": "Aim",
+      "mirrorClass": "bounty_hunter",
+      "defaultSpecies": [
+        "human",
+        "cyborg",
+        "zabrak"
+      ],
+      "advancedClasses": [
+        {
+          "id": "vanguard",
+          "name": "Vanguard",
+          "role": "Tank/DPS",
+          "description": "A heavily armored frontline soldier who closes with the enemy and unleashes blaster rifle fire, plasma grenades and explosive charges at close range.",
+          "disciplines": [
+            {
+              "id": "shield_specialist",
+              "name": "Shield Specialist",
+              "role": "Tank",
+              "description": "Uses advanced reactive shielding and heavy armor to absorb damage and hold the line for allies."
+            },
+            {
+              "id": "tactics",
+              "name": "Tactics",
+              "role": "DPS",
+              "description": "Closes aggressively and unleashes high-impact blaster fire and explosives to drop targets fast."
+            },
+            {
+              "id": "plasmatech",
+              "name": "Plasmatech",
+              "role": "DPS",
+              "description": "Engulfs enemies in superheated plasma weapons that burn through armor and inflict devastating damage over time."
+            }
+          ]
+        },
+        {
+          "id": "commando",
+          "name": "Commando",
+          "role": "Healer/DPS",
+          "description": "Wielding a massive assault cannon and an arsenal of advanced field equipment, the Commando provides overwhelming firepower or critical battlefield medicine.",
+          "disciplines": [
+            {
+              "id": "combat_medic",
+              "name": "Combat Medic",
+              "role": "Healer",
+              "description": "Uses kolto bombs, advanced medical probes and trauma care to keep the squad alive under fire."
+            },
+            {
+              "id": "gunnery",
+              "name": "Gunnery",
+              "role": "DPS",
+              "description": "Lays down sustained, devastating assault cannon fire that shreds armor and obliterates enemies at range."
+            },
+            {
+              "id": "assault_specialist",
+              "name": "Assault Specialist",
+              "role": "DPS",
+              "description": "Blends incendiary rounds and explosive ordnance to inflict rolling damage that builds into a deadly crescendo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smuggler",
+      "name": "Smuggler",
+      "faction": "Republic",
+      "description": "A roguish gun for hire who lives by their wits and a fast trigger finger, the Smuggler navigates the underworld of the galaxy with charm, cunning and a trusty blaster.",
+      "weaponType": "Blaster Pistols",
+      "primaryStat": "Mastery",
+      "legacyPrimaryStat": "Cunning",
+      "mirrorClass": "imperial_agent",
+      "defaultSpecies": [
+        "human",
+        "cyborg",
+        "zabrak",
+        "twilek"
+      ],
+      "advancedClasses": [
+        {
+          "id": "scoundrel",
+          "name": "Scoundrel",
+          "role": "Healer/DPS",
+          "description": "A dirty fighter who carries a scattergun, a med-pack and a thousand tricks to keep allies alive or drop enemies from the shadows.",
+          "disciplines": [
+            {
+              "id": "sawbones",
+              "name": "Sawbones",
+              "role": "Healer",
+              "description": "Uses kolto packs, medpacs and underworld medical tricks to patch up allies in the worst situations."
+            },
+            {
+              "id": "scrapper",
+              "name": "Scrapper",
+              "role": "DPS",
+              "description": "Slips behind enemies with stealth and unloads scattergun blasts at point-blank range to drop targets fast."
+            },
+            {
+              "id": "ruffian",
+              "name": "Ruffian",
+              "role": "DPS",
+              "description": "Combines blaster fire with brutal melee tactics and bleeding wounds that drain life over time."
+            }
+          ]
+        },
+        {
+          "id": "gunslinger",
+          "name": "Gunslinger",
+          "role": "DPS",
+          "description": "A master of the dual blaster pistols and tactical cover, the Gunslinger drops enemies from a distance with deadly accuracy.",
+          "disciplines": [
+            {
+              "id": "sharpshooter",
+              "name": "Sharpshooter",
+              "role": "DPS",
+              "description": "Drops priority targets with precise, high-damage blaster fire from cover at maximum range."
+            },
+            {
+              "id": "saboteur",
+              "name": "Saboteur",
+              "role": "DPS",
+              "description": "Deploys mines, incendiary grenades and explosive charges to control the battlefield and devastate groups."
+            },
+            {
+              "id": "dirty_fighting",
+              "name": "Dirty Fighting",
+              "role": "DPS",
+              "description": "Uses underhanded tricks like shrap bombs and bleeding wounds to wear enemies down inevitably."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
