@@ -3,105 +3,154 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:conv="clr-namespace:SwtorCharBuilder.Converters"
         Title="SWTOR Character Builder"
-        Height="720" Width="1000">
+        Height="820" Width="1200"
+        MinHeight="640" MinWidth="900"
+        Background="{StaticResource BackgroundBrush}"
+        WindowStartupLocation="CenterScreen"
+        TextOptions.TextFormattingMode="Display"
+        UseLayoutRounding="True">
 
     <Window.Resources>
         <conv:RarityToBrushConverter x:Key="RarityToBrush"/>
     </Window.Resources>
 
-    <Grid Margin="12">
+    <Grid Margin="36,28">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
-            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="24"/>
             <RowDefinition Height="*"/>
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
-        <TextBlock Text="SWTOR Character Builder"
-                   FontSize="24" FontWeight="Bold"
-                   Margin="0,0,0,12"/>
+        <!-- ============== HEADER ============== -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="SWTOR CHARACTER BUILDER" Style="{StaticResource HeaderText}"/>
+            <TextBlock Text="STAR WARS: THE OLD REPUBLIC  •  BUILD &amp; GEAR PLANNER"
+                       Style="{StaticResource SubHeaderText}"
+                       Margin="0,4,0,0"/>
+            <Border Height="2"
+                    Background="{StaticResource AccentBrush}"
+                    HorizontalAlignment="Left"
+                    Width="80"
+                    Margin="0,12,0,0"/>
+        </StackPanel>
 
-        <Grid Grid.Row="1" Margin="0,0,0,12">
+        <!-- ============== CONTENT ============== -->
+        <Grid Grid.Row="2">
             <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="120"/>
+                <ColumnDefinition Width="380"/>
+                <ColumnDefinition Width="24"/>
                 <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
-            <Grid.RowDefinitions>
-                <RowDefinition Height="Auto"/>
-                <RowDefinition Height="Auto"/>
-                <RowDefinition Height="Auto"/>
-                <RowDefinition Height="Auto"/>
-                <RowDefinition Height="Auto"/>
-            </Grid.RowDefinitions>
 
-            <TextBlock Text="Name:" Grid.Row="0" Grid.Column="0"
-                       VerticalAlignment="Center" Margin="0,4,8,4"/>
-            <TextBox Grid.Row="0" Grid.Column="1" Margin="0,4"
-                     Text="{Binding CharacterName, UpdateSourceTrigger=PropertyChanged}"/>
+            <!-- LEFT: CHARACTER -->
+            <Border Grid.Column="0" Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="CHARACTER" Style="{StaticResource SectionHeader}"/>
+                    <Border Height="1"
+                            Background="{StaticResource BorderColorBrush}"
+                            Margin="0,12,0,18"/>
 
-            <TextBlock Text="Species:" Grid.Row="1" Grid.Column="0"
-                       VerticalAlignment="Center" Margin="0,4,8,4"/>
-            <ComboBox Grid.Row="1" Grid.Column="1" Margin="0,4"
-                      ItemsSource="{Binding AllSpecies}"
-                      DisplayMemberPath="Name"
-                      SelectedItem="{Binding SelectedSpecies}"/>
+                    <TextBlock Text="NAME" Style="{StaticResource LabelText}" Margin="0,0,0,6"/>
+                    <TextBox Text="{Binding CharacterName, UpdateSourceTrigger=PropertyChanged}"/>
 
-            <TextBlock Text="Class:" Grid.Row="2" Grid.Column="0"
-                       VerticalAlignment="Center" Margin="0,4,8,4"/>
-            <ComboBox Grid.Row="2" Grid.Column="1" Margin="0,4"
-                      ItemsSource="{Binding AvailableClasses}"
-                      DisplayMemberPath="Name"
-                      SelectedItem="{Binding SelectedClass}"/>
+                    <TextBlock Text="SPECIES" Style="{StaticResource LabelText}" Margin="0,18,0,6"/>
+                    <ComboBox ItemsSource="{Binding AllSpecies}"
+                              DisplayMemberPath="Name"
+                              SelectedItem="{Binding SelectedSpecies}"/>
 
-            <TextBlock Text="Advanced Class:" Grid.Row="3" Grid.Column="0"
-                       VerticalAlignment="Center" Margin="0,4,8,4"/>
-            <ComboBox Grid.Row="3" Grid.Column="1" Margin="0,4"
-                      ItemsSource="{Binding AvailableAdvancedClasses}"
-                      DisplayMemberPath="Name"
-                      SelectedItem="{Binding SelectedAdvancedClass}"/>
+                    <TextBlock Text="CLASS" Style="{StaticResource LabelText}" Margin="0,18,0,6"/>
+                    <ComboBox ItemsSource="{Binding AvailableClasses}"
+                              DisplayMemberPath="Name"
+                              SelectedItem="{Binding SelectedClass}"/>
 
-            <TextBlock Text="Discipline:" Grid.Row="4" Grid.Column="0"
-                       VerticalAlignment="Center" Margin="0,4,8,4"/>
-            <ComboBox Grid.Row="4" Grid.Column="1" Margin="0,4"
-                      ItemsSource="{Binding AvailableDisciplines}"
-                      DisplayMemberPath="Name"
-                      SelectedItem="{Binding SelectedDiscipline}"/>
+                    <TextBlock Text="ADVANCED CLASS" Style="{StaticResource LabelText}" Margin="0,18,0,6"/>
+                    <ComboBox ItemsSource="{Binding AvailableAdvancedClasses}"
+                              DisplayMemberPath="Name"
+                              SelectedItem="{Binding SelectedAdvancedClass}"/>
+
+                    <TextBlock Text="DISCIPLINE" Style="{StaticResource LabelText}" Margin="0,18,0,6"/>
+                    <ComboBox ItemsSource="{Binding AvailableDisciplines}"
+                              DisplayMemberPath="Name"
+                              SelectedItem="{Binding SelectedDiscipline}"/>
+                </StackPanel>
+            </Border>
+
+            <!-- RIGHT: EQUIPMENT -->
+            <Border Grid.Column="2" Style="{StaticResource Card}">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0"
+                               Text="EQUIPMENT"
+                               Style="{StaticResource SectionHeader}"/>
+                    <Border Grid.Row="1"
+                            Height="1"
+                            Background="{StaticResource BorderColorBrush}"
+                            Margin="0,12,0,18"/>
+
+                    <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto">
+                        <ItemsControl ItemsSource="{Binding EquipmentSlots}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Style="{StaticResource SlotRow}" Margin="0,0,0,8">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="130"/>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Grid.Column="0"
+                                                       Text="{Binding SlotName}"
+                                                       VerticalAlignment="Center"
+                                                       Foreground="{StaticResource TextSecondaryBrush}"
+                                                       FontSize="12"
+                                                       FontWeight="SemiBold"/>
+
+                                            <ComboBox Grid.Column="1"
+                                                      ItemsSource="{Binding AvailableItems}"
+                                                      DisplayMemberPath="Name"
+                                                      SelectedItem="{Binding SelectedItem}"/>
+
+                                            <Border Grid.Column="2"
+                                                    Width="14" Height="14"
+                                                    Margin="14,0,2,0"
+                                                    CornerRadius="2"
+                                                    Background="{Binding SelectedItem.Rarity, Converter={StaticResource RarityToBrush}}"/>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </Grid>
+            </Border>
         </Grid>
 
-        <GroupBox Grid.Row="2" Header="Equipment">
-            <ScrollViewer VerticalScrollBarVisibility="Auto">
-                <ItemsControl ItemsSource="{Binding EquipmentSlots}">
-                    <ItemsControl.ItemTemplate>
-                        <DataTemplate>
-                            <Grid Margin="0,3">
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="120"/>
-                                    <ColumnDefinition Width="*"/>
-                                    <ColumnDefinition Width="Auto"/>
-                                </Grid.ColumnDefinitions>
-                                <TextBlock Text="{Binding SlotName}"
-                                           VerticalAlignment="Center"
-                                           FontWeight="SemiBold"/>
-                                <ComboBox Grid.Column="1"
-                                          ItemsSource="{Binding AvailableItems}"
-                                          DisplayMemberPath="Name"
-                                          SelectedItem="{Binding SelectedItem}"/>
-                                <Border Grid.Column="2"
-                                        Width="14" Height="14"
-                                        Margin="8,0,0,0"
-                                        CornerRadius="2"
-                                        Background="{Binding SelectedItem.Rarity, Converter={StaticResource RarityToBrush}}"/>
-                            </Grid>
-                        </DataTemplate>
-                    </ItemsControl.ItemTemplate>
-                </ItemsControl>
-            </ScrollViewer>
-        </GroupBox>
+        <!-- ============== FOOTER ============== -->
+        <Grid Grid.Row="3" Margin="0,24,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
 
-        <StackPanel Grid.Row="3" Orientation="Horizontal"
-                    HorizontalAlignment="Right" Margin="0,12,0,0">
-            <Button Content="Reset" Padding="16,4"
+            <TextBlock Grid.Column="0"
+                       VerticalAlignment="Center"
+                       Style="{StaticResource SubHeaderText}">
+                <Run Text="BUILD:"/>
+                <Run Text="{Binding CharacterName, FallbackValue=UNNAMED, TargetNullValue=UNNAMED}"
+                     Foreground="{StaticResource AccentBrush}"/>
+            </TextBlock>
+
+            <Button Grid.Column="1"
+                    Content="RESET BUILD"
+                    Style="{StaticResource GhostButton}"
                     Command="{Binding ResetBuildCommand}"/>
-        </StackPanel>
+        </Grid>
     </Grid>
 </Window>
